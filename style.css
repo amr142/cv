@@ -181,30 +181,45 @@ details li{display:grid;grid-template-columns:10rem 1fr;column-gap:.8rem}
 details li+li{border-top:1px solid #e1e8fb;margin-top:.72rem;padding-top:.72rem}
 details strong{color:#1c2a53}
 
-.intro{display:flex;flex-direction:column;align-items:center;padding:clamp(2.1rem,4vw,3.4rem) 0 0}
-.bio{padding:0;text-align:center;width:100%}
-.bio h1{font-size:clamp(2.45rem,7.1vw,5.1rem)}
-.bio .role{margin:.45rem 0 1rem;font-size:clamp(1.45rem,3vw,2.25rem)}
-.bio .summary{max-width:41rem;margin:auto;text-wrap:balance}
-.actions{justify-content:center;margin:1.7rem 0 0}
-.brands{display:flex;order:-1;align-items:center;gap:1.12rem;margin:0 auto 1.28rem}
-.brands img{height:clamp(20px,1.65vw,24px);width:auto;box-sizing:content-box;padding:.62rem 1rem;border-radius:10px;background:white;box-shadow:0 4px 18px #060e3026}
-.contact{width:100%;justify-content:center;margin:clamp(2rem,3.8vw,3.2rem) 0 0}
-.mast:before{mask-image:linear-gradient(90deg,black,transparent 45%,transparent 55%,black)}
-.mast{background:radial-gradient(ellipse at 50% 48%,#1c3266,transparent 70%),linear-gradient(110deg,#0a1025,#0d1533 52%,#141f49)}
+.intro{grid-template-columns:50% 50%;padding-top:clamp(2.4rem,4.2vw,3.65rem)}
+.bio{padding:0}
+.bio h1{font-size:clamp(3rem,6.3vw,5rem)}
+.bio .role{margin:.45rem 0 1.25rem;font-size:clamp(1.65rem,3vw,2.25rem)}
+.bio .summary{max-width:32rem;font-size:clamp(1rem,1.4vw,1.105rem);line-height:1.58;text-wrap:pretty}
+.summary+.summary{margin-top:.8rem}
+.summary strong{color:#f3f7ff;font-weight:600}
+.brands{position:relative;width:109%;margin-left:0;justify-self:start}
+.studio{display:block;width:100%;height:auto}
+.odoo,.flutter{position:absolute;width:22%;height:11.8%;padding:2.7% 3.3%;border-radius:12% / 28%;object-fit:contain;background:white;box-shadow:0 0 0 5px #99bcff1c,0 10px 32px #02081955}
+.odoo{top:1%;left:10%}
+.flutter{bottom:1.5%;right:43%;width:24%}
+.contact{width:100%;margin:clamp(2rem,4vw,3.3rem) 0 0}
+.mast{background:radial-gradient(ellipse at 78% 47%,#253f87a6,transparent 52%),linear-gradient(110deg,#090f24,#0d1633 52%,#131f48)}
+.mast:before{mask-image:linear-gradient(105deg,transparent 15%,#0002 38%,black 86%)}
 @media(max-width:980px){
+ .intro{grid-template-columns:52% 48%}
+ .brands{width:111%}
+ .bio .summary{max-width:97%}
+ .actions{gap:1rem;font-size:.94rem}
  section h2 svg{width:2rem;height:2rem;padding:.36rem;border-radius:9px}
  section{grid-template-columns:29% 71%}
  details li{grid-template-columns:8.6rem 1fr}
 }
+@media(max-width:780px){
+ .intro{padding-top:2.15rem}
+ .bio{max-width:35rem;margin:auto}
+ .bio h1{font-size:clamp(2.4rem,10.9vw,3.85rem)}
+ .bio .role{font-size:clamp(1.4rem,5.6vw,1.85rem);margin:.35rem 0 1rem}
+ .bio .summary{max-width:none;line-height:1.52}
+ .brands{margin:1.7rem auto 0;width:min(100%,26rem)}
+ .actions{justify-content:flex-start;margin-top:1.45rem;gap:1.5rem}
+ .mast{background:radial-gradient(ellipse at 50% 75%,#223e86a8,transparent 52%),linear-gradient(155deg,#090f24,#131f48)}
+ .mast:before{mask-image:linear-gradient(150deg,transparent 20%,#0003 50%,black)}
+ .contact{justify-content:center;margin-top:1.4rem}
+}
 @media(max-width:640px){
  .intro{padding-top:1.75rem}
- .brands{gap:.85rem;margin-bottom:1rem}
- .brands img{padding:.5rem .8rem;border-radius:8px}
- .bio h1{font-size:clamp(2.1rem,10.8vw,3.4rem);letter-spacing:-.045em}
- .bio .role{font-size:clamp(1.3rem,5.7vw,1.7rem);margin:.34rem 0 .8rem}
- .bio .summary{max-width:26rem;font-size:1rem;line-height:1.52}
- .actions{margin:1.22rem 0 0;gap:1rem 2rem}
+ .actions{justify-content:center;margin:1.22rem 0 0;gap:1rem 2rem;font-size:1rem}
  .contact{margin:1.3rem 0 0;padding:1.15rem 0;justify-items:center;align-items:center}
  details li{display:block}
  .bar nav a{padding:.75rem .2rem}

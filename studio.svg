@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 510" width="640" height="510" font-family="Segoe UI, Arial, sans-serif">
+  <title>Odoo development and a sample mobile CRM dashboard</title>
+  <defs>
+    <linearGradient id="editor" x2=".35" y2="1">
+      <stop stop-color="#142341"/><stop offset="1" stop-color="#080f23"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".75" y2="1">
+      <stop stop-color="#c9e1ff"/><stop offset=".3" stop-color="#566fa9"/><stop offset=".6" stop-color="#21365c"/><stop offset=".9" stop-color="#7997c7"/><stop offset="1" stop-color="#354e86"/>
+    </linearGradient>
+    <linearGradient id="rail">
+      <stop stop-color="#5162ba" stop-opacity=".45"/><stop offset="1" stop-color="#26365e" stop-opacity=".28"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#4075fc" stop-opacity=".6"/><stop offset="1" stop-color="#5253ee" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shade" x="-50%" y="-50%" width="200%" height="210%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+    <path id="star" d="M0-11Q1-1 11 0 1 1 0 11-1 1-11 0-1-1 0-11"/>
+  </defs>
+  <ellipse cx="332" cy="244" rx="305" ry="245" fill="url(#aura)"/>
+  <g transform="rotate(-26 322 246)" fill="none" stroke="#809fff">
+    <ellipse cx="322" cy="246" rx="335" ry="174" opacity=".29"/>
+    <ellipse cx="322" cy="246" rx="355" ry="194" stroke-dasharray="3 7" opacity=".35"/>
+    <circle cx="322" cy="72" r="4" fill="#78f6e8" stroke="none"/>
+    <circle cx="322" cy="420" r="4" fill="#78f6e8" stroke="none"/>
+  </g>
+  <use href="#star" x="553" y="40" fill="#81e3ff"/>
+  <use href="#star" x="90" y="466" fill="#81e3ff"/>
+  <use href="#star" x="596" y="79" fill="#c5dbff" transform="translate(238 32) scale(.6)"/>
+  <g transform="translate(36 75) rotate(-3 250 175)">
+    <rect x="3" y="17" width="500" height="346" rx="21" filter="url(#shade)" fill="#02091d" opacity=".65"/>
+    <rect width="506" height="350" rx="19" fill="url(#editor)" stroke="url(#rim)" stroke-width="1.7"/>
+    <path d="M1 48V19A18 18 0 0 1 19 1H487A18 18 0 0 1 505 19V48Z" fill="#263963"/>
+    <circle cx="26" cy="24" r="5.6" fill="#ff8886"/>
+    <circle cx="45" cy="24" r="5.6" fill="#ffd479"/>
+    <circle cx="64" cy="24" r="5.6" fill="#5adfc1"/>
+    <path d="M89 48V17Q89 10 96 10H259Q266 10 266 17V48" fill="#152444"/>
+    <path d="M96 10H259" stroke="#78eae0" stroke-width="2"/>
+    <path d="m112 23-6 6 6 6m12-12 6 6-6 6m-4-14-4 16" fill="none" stroke="#86d6ff" stroke-width="2" stroke-linecap="round"/>
+    <text x="140" y="34" font-size="16" fill="#e4eeff" font-family="Consolas, monospace">crm_lead.py</text>
+    <path d="m244 25 8 8m0-8-8 8M286 21v14m-7-7h14" stroke="#a6b7db" stroke-width="1.5"/>
+    <path d="M44 62V300M90 134V296M127 216V296" stroke="#344569"/>
+    <path fill="url(#rail)" d="M1 215H486V243H1z"/>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="17" fill="#e5eaff">
+      <g fill="#8799c0" font-size="15" text-anchor="end">
+        <text x="29" y="83">1</text><text x="29" y="109">2</text><text x="29" y="135">3</text>
+        <text x="29" y="161">4</text><text x="29" y="187">5</text><text x="29" y="213">6</text>
+        <text x="29" y="239">7</text><text x="29" y="265">8</text><text x="29" y="291">9</text>
+      </g>
+      <text x="58" y="83"><tspan fill="#d8a1ff">from</tspan> odoo <tspan fill="#d8a1ff">import</tspan> models</text>
+      <text x="58" y="135"><tspan fill="#d8a1ff">class</tspan> <tspan fill="#70ede0">Lead</tspan>(models.<tspan fill="#70ede0">Model</tspan>):</text>
+      <text x="95" y="161">_inherit = <tspan fill="#ffd391">'crm.lead'</tspan></text>
+      <text x="95" y="213"><tspan fill="#d8a1ff">def</tspan> <tspan fill="#83ceff">pipeline</tspan>(<tspan fill="#f7adb1">self</tspan>):</text>
+      <text x="132" y="236"><tspan fill="#d8a1ff">return</tspan> <tspan fill="#f7adb1">self</tspan>.<tspan fill="#83ceff">search</tspan>([</text>
+      <text x="151" y="265">(<tspan fill="#ffd391">'active'</tspan>, <tspan fill="#ffd391">'='</tspan>, <tspan fill="#85beff">True</tspan>)</text>
+      <text x="132" y="291">])</text>
+      <path d="M153 276v19" stroke="#8bf4e6" stroke-width="2"/>
+    </g>
+    <path fill="#1a2b50" d="M1 311H505V330Q505 349 486 349H19Q1 349 1 330Z"/>
+    <g stroke="#76eee2" stroke-width="1.8" fill="none">
+      <circle cx="24" cy="324" r="2.6"/><circle cx="24" cy="337" r="2.6"/><circle cx="35" cy="324" r="2.6"/><path d="M24 327v7q0-4 6-4t5-4"/>
+    </g>
+    <g font-size="14" fill="#d1dcf9">
+      <text x="47" y="335">main</text><text x="121" y="335">Python</text><text x="207" y="335">UTF-8</text>
+    </g>
+  </g>
+  <g transform="translate(399 95) rotate(5 102 194)">
+    <rect x="-9" y="11" width="212" height="391" rx="39" fill="#020613" opacity=".77" filter="url(#shade)"/>
+    <path stroke="#8fa4cb" stroke-width="5" stroke-linecap="round" d="M0 76v13m0 15v27m0 12v27m208-57v46"/>
+    <rect width="208" height="394" rx="36" stroke="url(#rim)" stroke-width="4" fill="#0b1127"/>
+    <rect x="7" y="7" width="194" height="380" rx="30" fill="#f5f7ff"/>
+    <rect x="76" y="13" width="56" height="14" rx="7" fill="#090e22"/>
+    <circle cx="123" cy="20" r="3" fill="#25315a"/>
+    <g fill="#151d42">
+      <text x="29" y="26" font-size="10" font-weight="700">9:41</text>
+      <path d="M149 24v-3h2v3m1 0v-5h2v5m1 0v-7h2v7m1 0v-9h2v9"/>
+      <rect x="165" y="17" width="14" height="7" rx="2" fill="none" stroke="#151d42"/>
+      <rect x="166.5" y="18.5" width="11" height="4" rx="1"/>
+      <rect x="180" y="19" width="1.5" height="3" rx="1"/>
+      <text x="22" y="58" font-size="20" font-weight="700" letter-spacing="-.7">Pipeline</text>
+      <rect x="139" y="42" width="45" height="19" rx="9.5" fill="#e4e7ff"/>
+      <text x="161" y="55" text-anchor="middle" fill="#5054a9" font-size="10" font-weight="600">Demo</text>
+      <rect x="20" y="74" width="168" height="146" rx="16" fill="white" stroke="#e3e8f7"/>
+      <g fill="none" stroke-width="13" stroke-linecap="round" transform="rotate(-90 104 147)">
+        <circle cx="104" cy="147" r="51" stroke="#6359ed" stroke-dasharray="143 200"/>
+        <circle cx="104" cy="147" r="51" stroke="#20bdb0" stroke-dasharray="84 250" stroke-dashoffset="-160"/>
+        <circle cx="104" cy="147" r="51" stroke="#ffae57" stroke-dasharray="43 300" stroke-dashoffset="-261"/>
+      </g>
+      <text x="104" y="150" text-anchor="middle" font-size="30" font-weight="700">48</text>
+      <text x="104" y="168" text-anchor="middle" font-size="12" fill="#5d6b89">Leads</text>
+      <g font-size="14" font-weight="500">
+        <circle cx="31" cy="243" r="5" fill="#6359ed"/><text x="47" y="248">New</text>
+        <circle cx="31" cy="275" r="5" fill="#20bdb0"/><text x="47" y="280">Qualified</text>
+        <circle cx="31" cy="307" r="5" fill="#ffae57"/><text x="47" y="312">Proposal</text>
+        <g text-anchor="end" font-weight="700">
+          <text x="180" y="248">24</text><text x="180" y="280">15</text><text x="180" y="312">9</text>
+        </g>
+      </g>
+    </g>
+    <path d="M20 329h168M23 259h162M23 291h162" stroke="#dce2f4"/>
+    <g fill="none" stroke="#8190ac" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke="#6259ec" stroke-width="3.5" d="M38 358v-7m6 7v-15m6 15v-10"/>
+      <circle cx="104" cy="347" r="4"/><path d="M96 359q0-6 8-6t8 6"/>
+      <rect x="155" y="345" width="16" height="14" rx="3"/><path d="M159 343v4m8-4v4m-12 3h16"/>
+    </g>
+    <rect x="73" y="377" width="62" height="3.5" rx="2" fill="#141d3e"/>
+  </g>
+</svg>
